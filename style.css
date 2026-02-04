@@ -1,0 +1,70 @@
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #fadadd, #e8daef);
+    text-align: center;
+    padding: 40px;
+    color: #3d3d3d;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+/* PROFILE IMAGE */
+.profile-pic {
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    border: 6px solid #f3e8ff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* INFO CARDS CONTAINER */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 50px;
+}
+
+/* INDIVIDUAL CARD */
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.1);
+}
+
+/* CARD TITLES */
+.card h3 {
+    color: #b784b7;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 70px;
+    background-color: #f3edf7;
+    padding: 30px;
+    text-align: center;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+
+/* FOOTER LINKS */
+.footer a {
+    text-decoration: none;
+    color: #a569bd;
+    margin: 0 12px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #6c3483;
+}
